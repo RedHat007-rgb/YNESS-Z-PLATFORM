@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 BACKEND_PRUBING_COMMAND=pnpm turbo prune --docker --scope=backend --out-dir=./out
 
 Design Users table: id, email, password_hash, profile_data, created_at, updated_at
@@ -13,3 +14,6 @@ Design MarketData table: id, symbol, price, volume, bid, ask, timestamp, exchang
 Plan foreign key relationships and cascading deletes
 
 Design indexes on frequently queried columns (user_id, symbol, timestamp)
+=======
+BACKEND_PRUNING_COMMAND=pnpm turbo prune --docker --scope=backend --out-dir=./out
+>>>>>>> 9c73d45b0ef10a86fc6b871c629d3b2a1d97346c
