@@ -11,7 +11,6 @@ import { ConfigModule } from '@nestjs/config';
     TypeOrmModule.forRoot({
       ...AppDataSource.options,
       autoLoadEntities: true,
-      migrationsRun: true,
 
       synchronize: false,
     }),
